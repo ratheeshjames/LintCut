@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Upper geometric bracket & prose token slab (#F4F4F2) -->
+    <path
+        android:fillColor="#F4F4F2"
+        android:pathData="M34,30H48V36H40V47H34Z" />
+    <path
+        android:fillColor="#F4F4F2"
+        android:pathData="M60,30H74V47H68V36H60Z" />
+    <path
+        android:fillColor="#F4F4F2"
+        android:pathData="M46,40H62V47H46Z" />
+
+    <!-- Signal Orange horizontal precision cut line (#E04A1D) -->
+    <path
+        android:fillColor="#E04A1D"
+        android:pathData="M24,51H84V57H24Z" />
+
+    <!-- Lower sanitized bracket & prose slab (#F4F4F2) -->
+    <path
+        android:fillColor="#F4F4F2"
+        android:pathData="M34,61H40V72H48V78H34Z" />
+    <path
+        android:fillColor="#F4F4F2"
+        android:pathData="M68,61H74V78H60V72H68Z" />
+    <path
+        android:fillColor="#F4F4F2"
+        android:pathData="M46,61H62V68H46Z" />
+</vector>
